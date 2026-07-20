@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visit — Fig & Filter</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">Fig &amp; Filter</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="catering.html">Catering</a>
+      <a href="about.html">About</a>
+      <a href="visit.html" aria-current="page">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="container">
+    <span class="eyebrow">Join Us Daily</span>
+    <h1 class="display">Find Your Table</h1>
+
+    <div class="card" style="margin-top:24px;max-width:420px;">
+      <div class="info-row" style="margin-bottom:16px;">
+        <span class="icon">📍</span>
+        <div>
+          <strong>8 Chalk Lane</strong><br>
+          Corner of Weaver Street<br>
+          London, E1 6QH<br>
+          <a href="#" class="link-underline">Get Directions ↗</a>
+        </div>
+      </div>
+      <div class="info-row mb-0">
+        <span class="icon">🕐</span>
+        <div>
+          <strong>Operating Hours</strong>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>Closed</td></tr>
+            <tr class="today"><td>Tuesday — Friday</td><td>7:30am – 5:00pm</td></tr>
+            <tr><td>Saturday</td><td>8:00am – 5:00pm</td></tr>
+            <tr><td>Sunday</td><td>8:00am – 5:00pm</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <figure class="photo ratio-16-9" style="position:relative;">
+      <img src="images/storefront.jpg" alt="The Fig & Filter corner shopfront with deep-green window frames and a pavement table" loading="eager">
+    </figure>
+    <p class="body-lg" style="font-style:italic;margin-top:16px;">"A sun-drenched corner spot perfect for morning rituals and afternoon focus."</p>
+  </section>
+
+  <section class="container">
+    <div class="card-grid card-grid-2">
+      <div>
+        <h2 class="headline-sm">How to Find Us</h2>
+        <p>Located just a 5-minute walk from Shoreditch High Street Station. If you're coming from the park, head south on Weaver Street until you hit the Chalk Lane intersection. Look for the fig-colored awning.</p>
+      </div>
+      <div class="info-row mb-0">
+        <span class="icon">🅿️</span>
+        <div>
+          <h2 class="headline-sm">Transit &amp; Parking</h2>
+          <p class="mb-0">Limited on-street parking is available on Weaver Street (Max 2 hours). We recommend the NCP on Great Eastern St for longer stays. Secure bike racks are located directly in front of the shop.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="card-grid card-grid-2">
+      <div>
+        <div class="info-row">
+          <span class="icon">🕐</span>
+          <div>
+            <h2 class="headline-sm">Get in Touch</h2>
+            <p>✉️ <a href="mailto:hello@figandfilter.com">hello@figandfilter.com</a><br>
+            📞 <a href="tel:+442071234567">+44 (0)20 7123 4567</a></p>
+            <a href="#" class="btn btn-primary">Book a Table</a>
+          </div>
+        </div>
+      </div>
+      <div class="map-placeholder" role="img" aria-label="Interactive map showing directions to Fig & Filter">
+        Interactive Map Loading...
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="logo">Fig &amp; Filter Cafe</span>
+        <p>Hand-crafted coffee and artisanal pastries served in the heart of the neighborhood.</p>
+      </div>
+      <div>
+        <div class="footer-nav-title">Discover</div>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="catering.html">Catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-nav-title">Support</div>
+        <ul class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="catering.html">Order catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-nav-title">Newsletter</div>
+        <p>Join our circle for seasonal bakery news and specials.</p>
+        <form class="newsletter-form" action="#" method="post">
+          <label for="newsletter-email-visit" class="visually-hidden">Email address</label>
+          <input id="newsletter-email-visit" type="email" placeholder="Email address" required>
+          <button type="submit" aria-label="Subscribe">➤</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">© Fig &amp; Filter Cafe</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
